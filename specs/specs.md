@@ -121,7 +121,7 @@ Round counter rule: increments only when `playerIndex` wraps from 1 → 0 (i.e. 
   £5   Bass     : 10    Player 2 (Bob):   £0
   £10  Perch    :  5    Round: 1 / 10
   £100 Carp     :  1    Turn: Alice's
-  Socks ~       :  2
+  -£3 Socks     :  2
 ```
 
 **Sock reveal:**
