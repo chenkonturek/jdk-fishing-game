@@ -33,13 +33,13 @@ Six classes, no packages, all in `src/`:
 ## Game Rules
 
 - 2 players alternate turns drawing from the shared pool over 10 rounds (20 draws total).
-- Drawing a Stinky Sock ends the game immediately — that player loses.
-- Otherwise, highest cumulative fish value after all 20 turns wins; `getWinner()` returns `null` on tie.
+- Drawing a Stinky Sock applies a -£3 penalty to that player's score; the game continues.
+- Highest cumulative fish value after all 20 turns wins; `getWinner()` returns `null` on tie.
 
 ## Verification Checklist (from specs)
 
 1. `make compile` — zero errors, `out/*.class` created.
 2. `make run` — welcome screen, prompts for 2 names.
 3. Turn alternation, score accumulation, round counter reaches 10.
-4. Sock edge case: temporarily populate pool with only socks → immediate termination + correct loss message.
+4. Sock edge case: temporarily populate pool with only socks → -£3 penalty applied, game continues.
 5. Full game edge case: 20 turns, no sock → winner/tie announcement.

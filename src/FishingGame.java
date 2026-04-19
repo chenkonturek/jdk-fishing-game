@@ -30,9 +30,7 @@ public class FishingGame {
             Display.showCatch(result.caught());
 
             if (result.sockCaught()) {
-                Display.showSockLoss(result.player());
-                Display.showGameEnd(players, null);
-                return;
+                Display.showSockPenalty(result.player());
             }
 
             System.out.println("  Press ENTER to continue...");

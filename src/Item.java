@@ -8,7 +8,7 @@ public class Item {
         ItemType.FISH_5,     new int[]{5},
         ItemType.FISH_10,    new int[]{10},
         ItemType.FISH_100,   new int[]{100},
-        ItemType.STINKY_SOCK, new int[]{0}
+        ItemType.STINKY_SOCK, new int[]{-3}
     );
 
     private static final Map<ItemType, String> NAMES = Map.of(

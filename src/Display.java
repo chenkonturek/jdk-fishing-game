@@ -32,7 +32,7 @@ public class Display {
             String.format("  \u00a35   Bass     : %2d", counts.getOrDefault(Item.ItemType.FISH_5, 0L)),
             String.format("  \u00a310  Perch    : %2d", counts.getOrDefault(Item.ItemType.FISH_10, 0L)),
             String.format("  \u00a3100 Carp     : %2d", counts.getOrDefault(Item.ItemType.FISH_100, 0L)),
-            String.format("  Socks ~       : %2d", counts.getOrDefault(Item.ItemType.STINKY_SOCK, 0L))
+            String.format("  -\u00a33 Sock  ~  : %2d", counts.getOrDefault(Item.ItemType.STINKY_SOCK, 0L))
         };
 
         String[] scoreLines = {
@@ -89,10 +89,10 @@ public class Display {
         System.out.println();
     }
 
-    public static void showSockLoss(Player loser) {
+    public static void showSockPenalty(Player player) {
         showSockArt();
         System.out.println();
-        System.out.printf("  %s loses! The sock has spoken.%n", loser.getName());
+        System.out.printf("  %s caught a Stinky Sock! -\u00a33 penalty.%n", player.getName());
         System.out.println();
     }
 
@@ -106,8 +106,8 @@ public class Display {
     public static void showGameEnd(Player[] players, Player winner) {
         System.out.println("  ====== FINAL SCORES ======");
         for (Player p : players) {
-            System.out.printf("  %-8s:  \u00a3%-4d |  %d fish%n",
-                p.getName(), p.getScore(), p.getFishCount());
+            System.out.printf("  %-8s:  %-5s |  %d fish%n",
+                p.getName(), formatPounds(p.getScore()), p.getFishCount());
         }
         System.out.println("  ==========================");
         if (winner != null) {
@@ -116,5 +116,9 @@ public class Display {
             System.out.println("  It's a tie!");
         }
         System.out.println();
+    }
+
+    private static String formatPounds(int v) {
+        return v < 0 ? "-\u00a3" + (-v) : "\u00a3" + v;
     }
 }
