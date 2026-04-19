@@ -5,7 +5,7 @@ A two-player CLI fishing game written in plain Java. Players take turns casting 
 ## Game Rules
 
 - 2 players alternate drawing from a pool of 42 items over 10 rounds (20 draws total)
-- Drawing a **Stinky Sock** ends the game immediately — that player loses
+- Drawing a **Stinky Sock** applies a £3 penalty to that player's score — the game continues
 - Otherwise, the player with the highest cumulative fish value wins
 - Ties are possible
 

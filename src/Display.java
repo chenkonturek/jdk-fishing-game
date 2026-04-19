@@ -89,10 +89,10 @@ public class Display {
         System.out.println();
     }
 
-    public static void showSockLoss(Player loser) {
+    public static void showSockPenalty(Player player) {
         showSockArt();
         System.out.println();
-        System.out.printf("  %s loses! The sock has spoken.%n", loser.getName());
+        System.out.printf("  %s caught a Stinky Sock! \u00a33 penalty.%n", player.getName());
         System.out.println();
     }
 
